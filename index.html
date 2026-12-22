@@ -16,7 +16,7 @@
 <meta property="og:image:width" content="800">
 <meta property="og:image:height" content="800">
 <link rel="icon" href="img/logo.webp">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <main>
@@ -44,17 +44,26 @@
   <section class="register" id="register" aria-labelledby="reg-title">
     <h2 id="reg-title">נרשמים כאן</h2>
     <form id="form" novalidate>
+      <div class="fields">
+      <div>
       <label for="first">שם פרטי</label>
       <input id="first" name="first" type="text" autocomplete="given-name" maxlength="40" required aria-describedby="first-err">
       <p class="err" id="first-err"></p>
+      </div>
 
+      <div>
       <label for="mother">שם האמא</label>
       <input id="mother" name="mother" type="text" autocomplete="off" maxlength="40" required aria-describedby="mother-err">
       <p class="err" id="mother-err"></p>
+      </div>
 
+      <div>
       <label for="phone">מספר טלפון</label>
       <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" required aria-describedby="phone-err">
       <p class="err" id="phone-err"></p>
+      </div>
+
+      </div>
 
       <button class="btn" id="send" type="submit">שליחת ההרשמה</button>
       <p class="err" id="form-err" role="alert"></p>
@@ -68,7 +77,6 @@
   </section>
 
   <section class="links" id="links" hidden>
-    <a class="btn ghost" id="group" target="_blank" rel="noopener" hidden><img src="img/whatsapp.svg" width="30" height="30" alt=""><span>לקבוצת העדכונים בוואטסאפ</span></a>
     <div class="contact" id="contact" hidden>
       <h2>לפרטים נוספים וכל שאלה</h2>
       <div class="person">
@@ -80,6 +88,7 @@
       </div>
       <a class="btn ghost" id="wa" target="_blank" rel="noopener"><img src="img/whatsapp.svg" width="30" height="30" alt=""><span>לשליחת הודעה בוואטסאפ</span></a>
     </div>
+    <a class="btn ghost" id="group" target="_blank" rel="noopener" hidden><img src="img/whatsapp.svg" width="30" height="30" alt=""><span>לקבוצת העדכונים בוואטסאפ</span></a>
   </section>
 
   <footer><p class="hand">החלטה טובה אחת – הזדמנות לזכות במשהו מיוחד!</p></footer>
