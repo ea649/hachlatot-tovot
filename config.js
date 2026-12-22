@@ -5,7 +5,7 @@ window.MIVTZA = {
   fields: { first: 'entry.1451132918', mother: 'entry.990578534', phone: 'entry.1327711860' },
 
   // קישור הזמנה לקבוצת העדכונים: https://chat.whatsapp.com/...
-  whatsappGroup: '',
+  whatsappGroup: 'https://chat.whatsapp.com/HFSK8OSHBYbHpRjR8WtBs6',
   // מספר לבירורים בפורמט בינלאומי, בלי + ובלי מקפים: 9725XXXXXXXX
   contactPhone: ''
 };
