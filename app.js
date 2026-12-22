@@ -6,7 +6,10 @@
     $('group').href = C.whatsappGroup; $('group').hidden = false; $('links').hidden = false;
   }
   if (/^\d{10,15}$/.test(C.contactPhone)) {
-    $('contact').href = 'https://wa.me/' + C.contactPhone; $('contact').hidden = false; $('links').hidden = false;
+    const n = C.contactPhone.replace(/^972/, '0');
+    $('wa').href = 'https://wa.me/' + C.contactPhone;
+    $('call').href = 'https://wa.me/' + C.contactPhone; $('call').textContent = n.slice(0, 3) + '-' + n.slice(3, 6) + '-' + n.slice(6);
+    $('contact').hidden = false; $('links').hidden = false;
   }
 
   // 0501234567 או +972501234567 ← 050-1234567

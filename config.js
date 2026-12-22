@@ -7,5 +7,5 @@ window.MIVTZA = {
   // קישור הזמנה לקבוצת העדכונים: https://chat.whatsapp.com/...
   whatsappGroup: 'https://chat.whatsapp.com/HFSK8OSHBYbHpRjR8WtBs6',
   // מספר לבירורים בפורמט בינלאומי, בלי + ובלי מקפים: 9725XXXXXXXX
-  contactPhone: ''
+  contactPhone: '972528908473'
 };
