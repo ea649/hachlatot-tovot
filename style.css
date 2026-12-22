@@ -90,6 +90,7 @@ footer { background: linear-gradient(var(--navy), transparent 50%), url(img/cont
 .banner:hover { background: #ffd982; }
 .banner:focus-visible { outline-color: var(--deep); outline-offset: -6px; }
 .banner .txt { position: relative; top: -2px; }
+.hero .btn { box-shadow: 0 0 16px rgba(255, 220, 130, .85), 0 0 44px 6px rgba(247, 165, 60, .6); }
 
 /* טאבלט ומחשב: טקסט מימין ומטבע משמאל, שלבים בשורה, שדות הטופס בשורה */
 @media (min-width: 760px) {

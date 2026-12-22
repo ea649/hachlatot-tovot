@@ -33,6 +33,10 @@
     if ($(id).getAttribute('aria-invalid') === 'true') check(id);
   }));
 
+  $('again').addEventListener('click', () => {
+    form.reset(); $('done').hidden = true; form.hidden = false; $('first').focus();
+  });
+
   form.addEventListener('submit', async e => {
     e.preventDefault();
     $('form-err').textContent = '';
@@ -46,12 +50,17 @@
     body.set(C.fields.phone, phone($('phone').value));
 
     send.disabled = true; send.textContent = 'שולח...';
+    // אם אין תשובה תוך 12 שניות עוצרים ומציגים הודעה, כדי שהטופס לא ייתקע על "שולח"
+    const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 12000);
     try {
       // גוגל לא מחזיר תשובה קריאה לאתר חיצוני, ולכן no-cors. תקלת רשת עדיין נתפסת כאן.
-      await fetch(C.formAction, { method: 'POST', mode: 'no-cors', body });
-      form.hidden = true; $('done').hidden = false; $('done').focus();
+      await fetch(C.formAction, { method: 'POST', mode: 'no-cors', credentials: 'omit', body, signal: stop.signal });
+      form.hidden = true; $('done').hidden = false; $('done').focus({ preventScroll: true });
+      $('done').scrollIntoView({ block: 'center' });
     } catch {
       $('form-err').textContent = 'השליחה לא הצליחה. צריך לבדוק את החיבור לאינטרנט ולנסות שוב.';
+    } finally {
+      clearTimeout(timer);
       send.disabled = false; send.textContent = 'שליחת ההרשמה';
     }
   });
