@@ -93,3 +93,8 @@ footer .hand { font-size: clamp(20px, 6vw, 32px); text-wrap: balance; }
 .links .btn { display: flex; align-items: center; justify-content: center; gap: 8px; padding-block: 12px; font-size: clamp(16px, 4.9vw, 21px); }
 .links .btn img { flex: none; }
 .links .btn span { position: relative; top: -2px; }
+
+.person { display: flex; align-items: center; gap: 16px; margin-top: 16px; }
+.person img { flex: none; width: clamp(104px, 30vw, 136px); height: auto; aspect-ratio: 1; border-radius: 50%; border: 3px solid var(--gold); }
+.person p { margin-top: 0; font-size: clamp(19px, 5.4vw, 23px); }
+.person .tel { padding: 4px 0; font-size: clamp(24px, 7vw, 32px); white-space: nowrap; }
