@@ -93,7 +93,7 @@ footer { background: linear-gradient(var(--navy), transparent 50%), url(img/cont
   .bh { font-size: 18px; }
   .logo { width: clamp(92px, 9vw, 124px); }
   h1 { grid-area: title; margin-top: 0; }
-  h1 span { font-size: min(4.6vw, 60px); }
+  h1 span { font-size: min(4.4vw, 57px); white-space: nowrap; }
   h1 strong { font-size: min(7.7vw, 100px); }
   .hero .hand { grid-area: hand; margin-top: 18px; font-size: min(4vw, 48px); }
   .prize { grid-area: prize; margin-top: clamp(20px, 3vw, 36px); font-size: min(3.6vw, 42px); }
