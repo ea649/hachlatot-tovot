@@ -61,3 +61,35 @@ footer .hand { font-size: clamp(20px, 6vw, 32px); text-wrap: balance; }
 .tel { display: inline-block; direction: ltr; padding: 8px 0; color: var(--gold); font-weight: 700; font-size: 32px; text-decoration: none; }
 .contact h2 { font-size: clamp(22px, 7vw, 32px); }
 .btn.ghost { padding-inline: 8px; font-size: clamp(19px, 5.7vw, 24px); }
+
+/* טאבלט לרוחב ומחשב: תמונה על כל הרוחב, טקסט מימין ומטבע משמאל, ומתחת שלבים מימין וטופס משמאל */
+@media (min-width: 760px) {
+  main { --side: max(40px, calc((100vw - 1160px) / 2)); max-width: none; display: grid; grid-template: "hero hero" auto "steps register" auto "links register" 1fr "foot foot" auto / 1.27fr 1fr; column-gap: clamp(32px, 6vw, 96px); }
+  .hero { grid-area: hero; display: grid; grid-template: "top top" auto "title coin" auto "hand coin" auto "prize coin" auto "btn coin" auto / 1.27fr 1fr; column-gap: clamp(24px, 4vw, 60px);
+    padding: 20px var(--side) clamp(56px, 7vw, 96px); text-align: start;
+    background: linear-gradient(transparent 70%, var(--navy) 96%), linear-gradient(to left, rgba(7, 20, 63, .94) 38%, transparent 72%), url(img/bg-wide.jpg) center 10% / cover no-repeat var(--navy); }
+  .top { grid-area: top; }
+  .bh { font-size: 18px; }
+  .logo { width: clamp(92px, 9vw, 124px); }
+  h1 { grid-area: title; margin-top: 0; }
+  h1 span { font-size: min(4.6vw, 60px); }
+  h1 strong { font-size: min(7.7vw, 100px); }
+  .hero .hand { grid-area: hand; margin-top: 18px; font-size: min(4vw, 48px); }
+  .prize { grid-area: prize; margin-top: clamp(20px, 3vw, 36px); font-size: min(3.6vw, 42px); }
+  .prize strong { font-size: min(5.3vw, 66px); }
+  .hero .btn { grid-area: btn; width: auto; justify-self: start; padding-inline: 56px; }
+  .coin { grid-area: coin; place-self: center; width: min(88%, 420px); margin: 0; }
+  .steps, .links { padding-inline: var(--side) 0; }
+  .steps { grid-area: steps; padding-top: 48px; }
+  .register { grid-area: register; padding-inline: 0 var(--side); }
+  .links { grid-area: links; padding-top: 32px; }
+  .links .btn { max-width: 400px; }
+  h2, .contact h2 { font-size: clamp(28px, 3.4vw, 38px); }
+  .steps li { font-size: clamp(25px, 2.4vw, 30px); }
+  footer { grid-area: foot; padding-block: 64px 56px; }
+  footer .hand { font-size: min(4.4vw, 48px); }
+}
+
+.links .btn { display: flex; align-items: center; justify-content: center; gap: 8px; padding-block: 12px; font-size: clamp(16px, 4.9vw, 21px); }
+.links .btn img { flex: none; }
+.links .btn span { position: relative; top: -2px; }
