@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מבצע החלטות טובות בפיקוד צפון – הרשמה</title>
+<meta name="description" content="החלטה טובה אחת – הזדמנות לזכות במטבע מיוחד שהתקבל מהרבי. נרשמים כאן.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#07143f">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="מבצע החלטות טובות בפיקוד צפון">
+<meta property="og:description" content="החלטה טובה אחת – הזדמנות לזכות במטבע מיוחד שהתקבל מהרבי. נרשמים כאן.">
+<meta property="og:url" content="https://ea649.github.io/hachlatot-tovot/">
+<meta property="og:image" content="https://ea649.github.io/hachlatot-tovot/img/share.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="800">
+<link rel="icon" href="img/logo.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div class="top">
+      <span class="bh">ב"ה</span>
+      <img class="logo" src="img/logo.webp" width="486" height="544" alt="רבנות פיקוד הצפון">
+    </div>
+    <h1><span>מבצע החלטות טובות</span> <strong>בפיקוד צפון!</strong></h1>
+    <p class="hand">רוצה לזכות במטבע מיוחד שהתקבל מהרבי?</p>
+    <img class="coin" src="img/coin.webp" width="620" height="620" alt="המטבע שעליו נערכת ההגרלה">
+    <p class="prize">מטבע של הרבי <strong>בשווי <bdi>1,000</bdi> דולר!</strong></p>
+    <a class="btn" href="#register">להרשמה למבצע</a>
+  </header>
+
+  <section class="steps" aria-labelledby="steps-title">
+    <h2 id="steps-title">כל מה שצריך לעשות:</h2>
+    <ol>
+      <li>לקבל החלטה טובה.</li>
+      <li>להצטרף למבצע.</li>
+      <li>להיכנס להגרלה!</li>
+    </ol>
+  </section>
+
+  <section class="register" id="register" aria-labelledby="reg-title">
+    <h2 id="reg-title">נרשמים כאן</h2>
+    <form id="form" novalidate>
+      <label for="first">שם פרטי</label>
+      <input id="first" name="first" type="text" autocomplete="given-name" maxlength="40" required aria-describedby="first-err">
+      <p class="err" id="first-err"></p>
+
+      <label for="mother">שם האמא</label>
+      <input id="mother" name="mother" type="text" autocomplete="off" maxlength="40" required aria-describedby="mother-err">
+      <p class="err" id="mother-err"></p>
+
+      <label for="phone">מספר טלפון</label>
+      <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" required aria-describedby="phone-err">
+      <p class="err" id="phone-err"></p>
+
+      <button class="btn" id="send" type="submit">שליחת ההרשמה</button>
+      <p class="err" id="form-err" role="alert"></p>
+      <p class="note">הפרטים נשמרים אצל מארגני המבצע, לצורך ההרשמה וההגרלה.</p>
+    </form>
+
+    <div id="done" class="done" tabindex="-1" hidden>
+      <h3>נרשמת למבצע!</h3>
+      <p>הפרטים נשלחו. בהצלחה בהגרלה!</p>
+    </div>
+  </section>
+
+  <section class="links" id="links" hidden>
+    <a class="btn ghost" id="group" target="_blank" rel="noopener" hidden>לקבוצת העדכונים בוואטסאפ</a>
+    <a class="btn ghost" id="contact" target="_blank" rel="noopener" hidden>לבירורים בוואטסאפ</a>
+  </section>
+
+  <footer><p class="hand">החלטה טובה אחת – הזדמנות לזכות במשהו מיוחד!</p></footer>
+</main>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
