@@ -21,7 +21,8 @@
   const checks = {
     first: v => /\p{L}{2}/u.test(v) ? '' : 'צריך לכתוב שם פרטי',
     mother: v => /\p{L}{2}/u.test(v) ? '' : 'צריך לכתוב את שם האמא',
-    phone: v => phone(v) ? '' : 'צריך לכתוב מספר נייד תקין, למשל 050-1234567'
+    phone: v => phone(v) ? '' : 'צריך לכתוב מספר נייד תקין, למשל 050-1234567',
+    decision: v => /\p{L}{2}/u.test(v) ? '' : 'צריך לכתוב את ההחלטה הטובה'
   };
   function check(id) {
     const msg = checks[id]($(id).value);
@@ -48,6 +49,8 @@
     body.set(C.fields.first, name($('first').value));
     body.set(C.fields.mother, name($('mother').value));
     body.set(C.fields.phone, phone($('phone').value));
+    body.set(C.fields.decision, name($('decision').value));
+    body.set(C.fields.anon, $('anon').checked ? 'כן' : 'לא');
 
     send.disabled = true; send.textContent = 'שולח...';
     // אם אין תשובה תוך 12 שניות עוצרים ומציגים הודעה, כדי שהטופס לא ייתקע על "שולח"

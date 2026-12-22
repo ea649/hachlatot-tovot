@@ -16,7 +16,7 @@
 <meta property="og:image:width" content="800">
 <meta property="og:image:height" content="800">
 <link rel="icon" href="img/logo.webp">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 <main>
@@ -64,6 +64,13 @@
       <p class="err" id="phone-err"></p>
       </div>
 
+      <div class="wide">
+      <label for="decision">מהי ההחלטה הטובה שלך?</label>
+      <textarea id="decision" name="decision" rows="2" maxlength="300" required aria-describedby="decision-err"></textarea>
+      <p class="err" id="decision-err"></p>
+      <label class="anon"><input id="anon" name="anon" type="checkbox"><span>להשאיר אנונימי</span></label>
+      </div>
+
       </div>
 
       <p class="note">הפרטים נשמרים אצל מארגני המבצע, לצורך ההרשמה וההגרלה.</p>
@@ -100,7 +107,7 @@
     <span class="txt">להצטרפות לקבוצת העדכונים</span>
   </a>
 </main>
-<script src="config.js?v=3"></script>
-<script src="app.js?v=4"></script>
+<script src="config.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
